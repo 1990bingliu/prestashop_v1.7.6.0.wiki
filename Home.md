@@ -49,5 +49,33 @@ prestashop_1.7.6.0_demo
 
 正常进入安装prestashop界面，则成功，等待片刻，将进入`Installation Assistant`，这时可观察到站点下的`prestashop.zip` 将被彻底解压出来。
 
+### 进入`Installation Assistant`
+1) step.1 Choose your language -> Chinese
 
+2) License agreements  -> Next
 
+3) System compatibility
+
+这里会报错，提示需要php启用 openSsl，则通过wampserver启用。Refresh 后出现这样表可继续下步
+```
+PrestaShop compatibility with your system environment has been verified!
+
+- Run the composer install command.
+- To get the latest internationalization data upgrade the ICU system package and the intl PHP extension.
+- Install and/or enable a PHP accelerator (highly recommended).
+- Setting "realpath_cache_size" to e.g. "5242880" or "5M" in php.ini* may improve performance on Windows significantly in some cases.
+```
+
+4) Store information  -> 输入信息
+
+5) System configuration -> 配置数据库信息
+
+6) Store installation -> 开始安装导入数据库
+
+又开始报错，说tw语言包下载不了，又重新安装了一次。还是失败了，最后改英文安装。
+
+英文语言也不，也是反复报错，卡在`Create default shop and lagnuages` 这一步，后面试了很多次终于成了。
+
+（网上也有说，邮箱不要写国内的，就可以。）
+
+### 删除prestashop站点目录下的`install`目录
