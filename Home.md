@@ -87,4 +87,6 @@ PrestaShop compatibility with your system environment has been verified!
 
 （网上也有说，邮箱不要写国内的，就可以。后来在公司用翻墙网，也安装过，发现还是不行）
 
+摸索了一下， 貌似第一安装都不行，后然把站点内容删除一次，再把包解压后重新用浏览器进入站点的安装导向好像就可哦！
+
 ### 删除prestashop站点目录下的`install`目录
