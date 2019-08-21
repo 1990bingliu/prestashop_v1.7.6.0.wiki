@@ -6,9 +6,11 @@ Web server: Apache 2.x, Nginx
 PHP 5.6+
 MySQL 5.0+ installed with a database created
 
-Configuration
+**Configuration**
 
-In the PHP configuration (php.ini file), set memory_limit to "128M" and upload_max_filesize to "16M" (or more if available)
+In the PHP configuration (php.ini file), set memory_limit to "128M" 
+and upload_max_filesize to "16M" (or more if available)
+
 Must-have PHP extensions: Mcrypt, OpenSSL, Zip, Curl, GD, PDO
 ```
 
@@ -83,6 +85,6 @@ PrestaShop compatibility with your system environment has been verified!
 
 英文语言也不，也是反复报错，卡在`Create default shop and lagnuages` 这一步，后面试了很多次终于成了。
 
-（网上也有说，邮箱不要写国内的，就可以。）
+（网上也有说，邮箱不要写国内的，就可以。后来在公司用翻墙网，也安装过，发现还是不行）
 
 ### 删除prestashop站点目录下的`install`目录
