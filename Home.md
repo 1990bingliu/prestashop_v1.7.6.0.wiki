@@ -1,11 +1,18 @@
 ## 搭建Prestashop
 
 ### 安装环境要求
-PHP 5.4+
+```
+Web server: Apache 2.x, Nginx
+PHP 5.6+
+MySQL 5.0+ installed with a database created
 
-MySQL 5.0+
+Configuration
 
-Apache 2.x or Nginx
+In the PHP configuration (php.ini file), set memory_limit to "128M" and upload_max_filesize to "16M" (or more if available)
+Must-have PHP extensions: Mcrypt, OpenSSL, Zip, Curl, GD, PDO
+```
+
+[官方要求](https://www.prestashop.com/en/system-requirements)
 
 1) win下可用Wampserver [Download](http://www.wampserver.com/en/)
 
@@ -13,8 +20,8 @@ Apache 2.x or Nginx
 
 
 ### 下载prestashop
-1) 下载地址官网 prestashop_v1.7.6.0版本
-2) 解压出来 `G:/prestashop_1.7.6.0_demo`
+1) 下载地址官网 prestashop_v1.7.6.0版本 [Download](https://www.prestashop.com/en/download)
+2) 解压出来 `G:/prestashop_1.7.6.0_demo` 
 ```
 prestashop_1.7.6.0_demo
    |--- index.php                # 这个是安装文件
